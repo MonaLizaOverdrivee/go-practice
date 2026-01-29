@@ -14,7 +14,7 @@ type timestamp struct {
 }
 type account struct {
 	Login    string `json:"login"`
-	Password string
+	Password string `json:"password"`
 	url      string
 	timestamp
 }
